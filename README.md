@@ -109,3 +109,32 @@ To explore how accessible technology can help rural communities discover local t
 **Developer:** Geya Sri Rongala
 
 **Status:** Interactive prototype | Under development
+
+## Application Screenshots
+
+### Language Selection
+![Language Selection](screenshots/language-selection.png)
+
+### Home Dashboard
+![Home Screen](screenshots/home-screen.png)
+
+### Post a Request
+![Post Request](screenshots/post-request.png)
+
+### Browse Nearby Requests
+![Browse Requests](screenshots/browse-requests.png)
+
+## Current Limitations
+
+- OTP authentication currently operates in demo mode. No actual SMS is sent.
+- Data persistence and backend functionality are limited in the current prototype.
+- Production authentication, secure backend integration and deployment are planned for future development.
+
+## Future Improvements
+
+- Real SMS-based authentication.
+- Firebase or another secure backend.
+- Real-time notifications.
+- Improved location-based matching.
+- User profiles and service-provider verification.
+- Secure cloud database and scalable deployment.
