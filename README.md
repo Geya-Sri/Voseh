@@ -112,17 +112,24 @@ To explore how accessible technology can help rural communities discover local t
 
 ## Application Screenshots
 
-### Language Selection
-![Language Selection](screenshots/language-selection.png)
+The following screenshots showcase the VOSEH application interface and its key features.
 
-### Home Dashboard
-![Home Screen](screenshots/home-screen.png)
+### Screenshots Gallery
 
-### Post a Request
-![Post Request](screenshots/post-request.png)
+![VOSEH Screenshot 1](Screenshot%202027-01-01%20201425.png)
 
-### Browse Nearby Requests
-![Browse Requests](screenshots/browse-requests.png)
+![VOSEH Screenshot 2](Screenshot%202027-01-01%20201504.png)
+
+![VOSEH Screenshot 3](Screenshot%202027-01-01%20202817.png)
+
+![VOSEH Screenshot 4](Screenshot%202027-01-01%20203120.png)
+
+![VOSEH Screenshot 5](Screenshot%202027-01-01%20203204.png)
+
+![VOSEH Screenshot 6](Screenshot%202027-01-01%20203257.png)
+
+![VOSEH Screenshot 7](Screenshot%202027-01-01%20203336.png)
+
 
 ## Current Limitations
 
